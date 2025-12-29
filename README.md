@@ -53,12 +53,12 @@ The application solves the critical challenge of **"Overbooking"** in high-deman
 
 | Component | Technology | Description |
 |-----------|------------|-------------|
-| **Frontend** | React + Vite | Fast, modern client-side framework |
-| **Styling** | Vanilla CSS | Custom variables, Glassmorphism design system |
-| **Backend** | Node.js + Express | RESTful API architecture |
-| **Database** | MongoDB (Atlas) | Cloud NoSQL database with Mongoose ODM |
-| **Auth** | JWT + Bcrypt | Secure, stateless authentication |
-| **AI** | Google Gemini SDK | Generative AI for content enhancement |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white) | Fast, modern client-side framework |
+| **Styling** | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) | Custom variables, Glassmorphism design system |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) | RESTful API architecture |
+| **Database** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) | Cloud NoSQL database with Mongoose ODM |
+| **Auth** | ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) | Secure, stateless authentication |
+| **AI** | ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google%20gemini&logoColor=white) | Generative AI for content enhancement |
 
 ---
 
